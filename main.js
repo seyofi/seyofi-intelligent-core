@@ -16,7 +16,7 @@
     t1: 'Online store', t2: 'Company website', t3: 'Launch page', t4: 'Booking portal',
     workTitle: 'What we launched', w1: 'Mansoob', w1t: 'A site for an engineering office. A concept to show the approach, not a client.',
     w2: 'Sanad', w2t: 'Purchasing forms in a single file that works offline.', w3: 'Mizan', w3t: 'Compare supplier quotations and pick the one that weighs most.',
-    open: 'Open the site', openDemo: 'Open the live demo', altMansoob: 'Home page of the Mansoob site', altSanad: 'Sanad system page', altMizan: 'Mizan system page',
+    open: 'Open the site', openDemo: 'Open the live demo', altMansoob: 'Home page of the Mansoob site', w4: 'Thanya', w4t: 'An immersive abaya store. A concept to show the approach, not a client.', altThanya: 'Home page of the Thanya store', altSanad: 'Sanad system page', altMizan: 'Mizan system page',
     processTitle: 'How we work', p1: 'Idea', p1t: 'You describe what you want and for whom; we write down what will be built.',
     p2: 'Design', p2t: 'You see the product and approve it before any code is written.', p3: 'Build', p3t: 'We build and test on phone and computer.',
     p4: 'Launch', p4t: 'We publish it and hand you how to run and change it.',

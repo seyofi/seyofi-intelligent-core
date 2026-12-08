@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Seyofi Intelligent Core — من الفكرة إلى الإطلاق</title>
+<meta name="description" content="نبني المتاجر والمواقع والتطبيقات والأنظمة، ونطلقها جاهزة للعمل.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='66 86 250 250'%3E%3Cpath fill='%23231E5C' d='M190 110H254A56 56 0 0 1 310 166V274A56 56 0 0 1 254 330H146A56 56 0 0 1 90 274V210H166A24 24 0 0 0 190 186Z'/%3E%3Crect x='72' y='92' width='96' height='96' rx='26' fill='%23FF6A4D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="66 86 250 250">
+    <path fill="currentColor" d="M190 110H254A56 56 0 0 1 310 166V274A56 56 0 0 1 254 330H146A56 56 0 0 1 90 274V210H166A24 24 0 0 0 190 186Z"/>
+    <rect x="72" y="92" width="96" height="96" rx="26" fill="#FF6A4D"/>
+  </symbol>
+  <symbol id="wordmark" viewBox="0 -14 532 114">
+    <path fill="currentColor" fill-rule="evenodd" d="M26 0H86V24H28V38H60A26 26 0 0 1 86 64V74A26 26 0 0 1 60 100H0V76H58V62H26A26 26 0 0 1 0 36V26A26 26 0 0 1 26 0Z
+      M124 0H178V24H128V38H170V62H128V76H178V100H124A24 24 0 0 1 100 76V24A24 24 0 0 1 124 0Z
+      M190 0H222L238 30L254 0H286L252 58V100H224V58Z
+      M334 0H366A34 34 0 0 1 400 34V66A34 34 0 0 1 366 100H334A34 34 0 0 1 300 66V34A34 34 0 0 1 334 0ZM338 26A10 10 0 0 0 328 36V64A10 10 0 0 0 338 74H362A10 10 0 0 0 372 64V36A10 10 0 0 0 362 26Z
+      M438 0H488V24H442V40H482V64H442V100H414V24A24 24 0 0 1 438 0Z
+      M502 32H530V100H502Z"/>
+    <rect x="498" y="-12" width="30" height="30" rx="8" fill="#FF6A4D"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main" data-i="skip">انتقل إلى المحتوى</a>
+
+<header class="top">
+  <a class="brand" href="#hero" aria-label="Seyofi Intelligent Core">
+    <svg class="brand-mark"><use href="#mark"/></svg>
+    <svg class="brand-word"><use href="#wordmark"/></svg>
+  </a>
+  <nav aria-label="الأقسام">
+    <a href="#services" data-i="navServices">ما نطلقه</a>
+    <a href="#studio" data-i="navStudio">استوديو المواقع</a>
+    <a href="#work" data-i="navWork">أعمالنا</a>
+    <a href="#process" data-i="navProcess">كيف نعمل</a>
+  </nav>
+  <button type="button" class="lang" id="lang" lang="en">English</button>
+  <a class="btn primary small" href="#contact" data-i="navContact">تواصل معنا</a>
+</header>
+
+<main id="main">
+  <section class="hero" id="hero">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <svg class="hero-fallback" aria-hidden="true"><use href="#mark"/></svg>
+    <div class="hero-copy">
+      <p class="kicker" dir="ltr">SEYOFI INTELLIGENT CORE</p>
+      <h1 data-i="h1">من الفكرة<br>إلى الإطلاق</h1>
+      <p class="lead" data-i="lead">نبني المتاجر والمواقع والتطبيقات والأنظمة، ونطلقها جاهزة للعمل.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact" data-i="cta">ابدأ مشروعك</a>
+        <a class="btn ghost" href="#work" data-i="ctaWork">شاهد ما أطلقناه</a>
+      </div>
+    </div>
+    <p class="scroll-hint" data-i="scrollHint">مرّر للأسفل</p>
+  </section>
+
+  <section class="tunnel" id="tunnel" aria-labelledby="tunnel-title">
+    <div class="stick">
+      <div class="space" id="space" aria-hidden="true"></div>
+      <div class="tunnel-end" id="tunnel-end">
+        <h2 id="tunnel-title" data-i="tunnelTitle">كل ما يلزم للإطلاق في مكان واحد</h2>
+        <p data-i="tunnelText">تصميم، وبرمجة، ونشر، ومتابعة بعد التشغيل.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="beams" aria-hidden="true"><i></i><i></i></div>
+    <h2 id="services-title" data-i="servicesTitle">ما نطلقه</h2>
+    <ul class="cards">
+      <li class="card tilt">
+        <div class="obj layers" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3 data-i="s1">الأنظمة</h3>
+        <p data-i="s1t">أنظمة تدير عملك: الطلبات، والمشتريات، والعملاء، والتقارير.</p>
+      </li>
+      <li class="card tilt">
+        <div class="obj phone" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3 data-i="s2">التطبيقات</h3>
+        <p data-i="s2t">تطبيقات للجوال والويب يستخدمها عملاؤك أو فريقك كل يوم.</p>
+      </li>
+      <li class="card tilt">
+        <div class="obj windows" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3 data-i="s3">المواقع والمتاجر</h3>
+        <p data-i="s3t">مواقع شركات ومتاجر إلكترونية بالعربية والإنجليزية.</p>
+      </li>
+      <li class="card tilt">
+        <div class="obj orbit" aria-hidden="true"><i class="core"></i><i class="ring"></i><i class="ring two"></i></div>
+        <h3 data-i="s4">الحلول الذكية</h3>
+        <p data-i="s4t">ذكاء اصطناعي داخل عملك: يلخّص، ويصنّف، ويجيب، حسب حاجتك.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <div class="stick">
+      <div class="studio-head">
+        <h2 id="studio-title" data-i="studioTitle">استوديو المواقع</h2>
+        <p data-i="studioText">قسم خاص لبناء المواقع: تصميم بهوية خاصة بك، يعمل على الجوال أولًا.</p>
+        <ul class="tags">
+          <li data-i="t1">متجر إلكتروني</li><li data-i="t2">موقع شركة</li><li data-i="t3">صفحة إطلاق</li><li data-i="t4">بوابة حجز</li>
+        </ul>
+      </div>
+      <div class="deck" id="deck" aria-hidden="true">
+        <figure data-slot="-2"><img src="img/sanad.webp" alt="" loading="lazy" width="960" height="600"></figure>
+        <figure data-slot="-1"><img src="img/mansoob-projects.webp" alt="" loading="lazy" width="960" height="600"></figure>
+        <figure data-slot="2"><img src="img/mizan.webp" alt="" loading="lazy" width="960" height="600"></figure>
+        <figure data-slot="1"><img src="img/mansoob-en.webp" alt="" loading="lazy" width="960" height="600"></figure>
+        <figure data-slot="0"><img src="img/mansoob-home.webp" alt="" loading="lazy" width="960" height="600"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-title">
+    <h2 id="work-title" data-i="workTitle">ما أطلقناه</h2>
+    <ul class="launches">
+      <li class="launch tilt">
+        <img src="img/mansoob-home.webp" alt="الصفحة الرئيسية لموقع منسوب" data-alt="altMansoob" loading="lazy" width="960" height="600">
+        <div>
+          <h3 data-i="w1">منسوب</h3>
+          <p data-i="w1t">موقع لمكتب هندسي. نموذج تصوري لعرض الأسلوب، وليس لعميل.</p>
+          <a href="https://seyofi.github.io/seyofi-engineering-consultancy/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
+        </div>
+      </li>
+      <li class="launch tilt">
+        <img src="img/sanad.webp" alt="صفحة نظام سند" data-alt="altSanad" loading="lazy" width="960" height="600">
+        <div>
+          <h3 data-i="w2">سند</h3>
+          <p data-i="w2t">نماذج المشتريات في ملف واحد يعمل دون إنترنت.</p>
+          <a href="https://seyofi.github.io/sanad/" target="_blank" rel="noopener" data-i="openDemo">افتح العرض الحي</a>
+        </div>
+      </li>
+      <li class="launch tilt">
+        <img src="img/mizan.webp" alt="صفحة نظام ميزان" data-alt="altMizan" loading="lazy" width="960" height="600">
+        <div>
+          <h3 data-i="w3">ميزان</h3>
+          <p data-i="w3t">مقارنة عروض الموردين لاختيار العرض الراجح.</p>
+          <a href="https://seyofi.github.io/mizan/" target="_blank" rel="noopener" data-i="openDemo">افتح العرض الحي</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="process" id="process" aria-labelledby="process-title">
+    <h2 id="process-title" data-i="processTitle">كيف نعمل</h2>
+    <div class="rail" id="rail" aria-hidden="true"><i id="runner"></i></div>
+    <ol class="steps">
+      <li><span aria-hidden="true">1</span><h3 data-i="p1">الفكرة</h3><p data-i="p1t">تصف ما تريد ولمن، ونكتب معك ما سيُبنى.</p></li>
+      <li><span aria-hidden="true">2</span><h3 data-i="p2">التصميم</h3><p data-i="p2t">ترى شكل المنتج وتعتمده قبل كتابة البرنامج.</p></li>
+      <li><span aria-hidden="true">3</span><h3 data-i="p3">البناء</h3><p data-i="p3t">نبني ونختبر على الجوال والحاسوب.</p></li>
+      <li><span aria-hidden="true">4</span><h3 data-i="p4">الإطلاق</h3><p data-i="p4t">ننشره، ونسلّمك طريقة تشغيله وتعديله.</p></li>
+    </ol>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="reach">
+      <h2 id="contact-title" data-i="navContact">تواصل معنا</h2>
+      <p data-i="contactText">صف ما تريد إطلاقه، واترك رقمك أو بريدك لنرد عليك.</p>
+      <ul>
+        <li><a id="wa-link" href="https://wa.me/966508500819" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 0 0-7.3 12.8L3.5 20.5l4.4-1.1A8.5 8.5 0 1 0 12 3.5Z"/><path d="M8.8 8.6c.3 3.4 3.2 6.3 6.6 6.6l1-1.7-2.4-1.2-.9 1c-1.2-.5-2-1.4-2.5-2.5l1-.9-1.1-2.3Z"/></svg>
+          <span><b data-i="whatsapp">واتساب</b><bdi dir="ltr">+966 50 850 0819</bdi></span>
+        </a></li>
+        <li><a id="mail-link" href="mailto:seyofi85@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="m4 8 8 5.5L20 8"/></svg>
+          <span><b data-i="email">البريد الإلكتروني</b><bdi dir="ltr">seyofi85@gmail.com</bdi></span>
+        </a></li>
+      </ul>
+    </div>
+    <form id="brief" novalidate>
+      <fieldset>
+        <legend data-i="kind">نوع المشروع</legend>
+        <label><input type="radio" name="kind" value="t1" checked><span data-i="t1">متجر إلكتروني</span></label>
+        <label><input type="radio" name="kind" value="t2"><span data-i="t2">موقع شركة</span></label>
+        <label><input type="radio" name="kind" value="k3"><span data-i="k3">تطبيق</span></label>
+        <label><input type="radio" name="kind" value="k4"><span data-i="k4">نظام داخلي</span></label>
+        <label><input type="radio" name="kind" value="s4"><span data-i="s4">الحلول الذكية</span></label>
+        <label><input type="radio" name="kind" value="k5"><span data-i="k5">استفسار عام</span></label>
+      </fieldset>
+      <div class="field">
+        <label for="name" data-i="nameLabel">الاسم</label>
+        <input id="name" autocomplete="name" maxlength="80" aria-describedby="name-error">
+        <p class="error" id="name-error"></p>
+      </div>
+      <div class="pair">
+        <div class="field">
+          <label for="phone" data-i="phoneLabel">رقم الجوال</label>
+          <input id="phone" type="tel" dir="ltr" autocomplete="tel" maxlength="24" placeholder="05XXXXXXXX" aria-describedby="phone-error">
+          <p class="error" id="phone-error"></p>
+        </div>
+        <div class="field">
+          <label for="mail" data-i="email">البريد الإلكتروني</label>
+          <input id="mail" type="email" dir="ltr" autocomplete="email" maxlength="120" placeholder="name@example.com" aria-describedby="mail-error">
+          <p class="error" id="mail-error"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="idea" data-i="ideaLabel">رسالتك</label>
+        <textarea id="idea" rows="4" maxlength="600" placeholder="مثال: أريد متجرًا لمحمصة قهوة في الرياض مع اشتراك شهري" data-ph="ideaPh" aria-describedby="idea-error"></textarea>
+        <p class="error" id="idea-error"></p>
+      </div>
+      <div class="actions">
+        <button class="btn primary" type="submit" value="whatsapp" data-i="sendWhatsapp">أرسل عبر واتساب</button>
+        <button class="btn ghost" type="submit" value="email" data-i="sendEmail">أرسل بالبريد</button>
+      </div>
+      <p id="status" role="status"></p>
+      <p class="note" data-i="note">تُفتح رسالتك جاهزة في واتساب أو بريدك، وتصلنا بعد أن تضغط «إرسال» هناك. لا يخزّن الموقع شيئًا.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <svg class="brand-word" aria-hidden="true"><use href="#wordmark"/></svg>
+  <p data-i="footer">من الفكرة إلى الإطلاق</p>
+  <p class="foot-links"><a href="https://wa.me/966508500819" target="_blank" rel="noopener" data-i="whatsapp">واتساب</a><a href="mailto:seyofi85@gmail.com" data-i="email">البريد الإلكتروني</a></p>
+  <p dir="ltr">© 2026 Seyofi Intelligent Core</p>
+</footer>
+
+<script src="hero.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

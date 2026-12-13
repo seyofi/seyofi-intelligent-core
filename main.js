@@ -164,5 +164,5 @@
   $('lang').addEventListener('click', () => setLang(lang === 'ar' ? 'en' : 'ar'));
   let saved = new URLSearchParams(location.search).get('lang');
   if (!saved) { try { saved = localStorage.getItem('sic-lang'); } catch { /* private mode */ } }
-  if (saved === 'en') setLang('en'); else { buildWords(); scrolled(); }
+  if (saved === 'ar') { buildWords(); scrolled(); } else setLang('en');
 })();

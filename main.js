@@ -9,14 +9,24 @@
     skip: 'Skip to content', navServices: 'What we launch', navStudio: 'Website studio', navWork: 'Our work', navProcess: 'How we work',
     cta: 'Start your project', ctaWork: 'See what we launched', h1: 'From idea<br>to launch', lead: 'We build stores, websites, apps and systems, and launch them ready to work.',
     scrollHint: 'Scroll down', tunnelTitle: 'Everything a launch needs, in one place', tunnelText: 'Design, development, publishing and follow-up after go-live.',
-    servicesTitle: 'What we launch', s1: 'Systems', s1t: 'Systems that run your work: orders, purchasing, customers and reports.',
-    s2: 'Apps', s2t: 'Mobile and web apps your customers or team use every day.', s3: 'Websites and stores', s3t: 'Company websites and online stores in Arabic and English.',
-    s4: 'Smart solutions', s4t: 'AI inside your work: it summarises, sorts and answers, as you need.',
+    servicesTitle: 'What we launch', s1: 'Systems', s1t: 'Systems that run your work: orders, purchasing, customers and reports.', s1p: 'From 1,990 SAR',
+    s2: 'Apps', s2t: 'Mobile and web apps your customers or team use every day.', s2p: 'From 1,990 SAR', s3: 'Websites and stores', s3t: 'Company websites and online stores in Arabic and English.', s3p: '399 – 1,990 SAR',
+    s4: 'Smart solutions', s4t: 'AI inside your work: it summarises, sorts and answers, as you need.', s4p: 'Priced by need',
+    trustLine: '12+ launches · 3 markets (Gulf, Egypt, new) · maintenance from 149 SAR/month',
+    compareTitle: 'How we compare', cmp1h: 'No deposit', cmp1t: 'You pay after the first screen is approved, not before',
+    cmp2h: 'First screen in two days', cmp2t: 'No weeks of waiting before you see anything',
+    cmp3h: 'Prices stated upfront', cmp3t: '399 to 1,990 SAR, no behind-the-scenes negotiation',
+    filAll: 'All', filWomen: "Women's", filCompany: 'Company sites', filStore: 'Stores', filSystem: 'Systems',
+    faqTitle: 'Frequently asked', faq1q: 'Do I pay a deposit?', faq1a: 'No, never a deposit. We build your first screen within two days with no commitment, and you pay after approving it, before delivery.',
+    faq2q: 'How long does delivery take?', faq2a: 'The first screen in about two days. The full project in one to two weeks depending on its size.',
+    faq3q: 'Are the images real or AI-generated?', faq3a: 'Every concept is clearly labelled when its images are AI-generated. For your real project we use your own photos, or generate images and tell you so.',
+    faq4q: "What if I don't like the design?", faq4a: 'You approve the first screen before any payment. If you don’t like it, we revise it or stop work with no financial obligation on you.',
+    openLive: 'Open the live demo →',
     studioTitle: 'Website studio', studioText: 'A section dedicated to websites: a design with your own identity, built for the phone first.',
     t1: 'Online store', t2: 'Company website', t3: 'Launch page', t4: 'Booking portal', t5: 'WordPress sites',
     workTitle: 'What we launched', w1: 'Mansoob', w1t: 'A site for an engineering office. A concept to show the approach, not a client.',
     w2: 'Sanad', w2t: 'Purchasing forms in a single file that works offline.', w3: 'Mizan', w3t: 'Compare supplier quotations and pick the one that weighs most.',
-    open: 'Open the site', openDemo: 'Open the live demo', altMansoob: 'Home page of the Mansoob site', w5: 'Najr', w5t: 'An immersive coffee store: from the ringing mortar to the roast, the dallah and the cup. A concept to show the approach, not a client.', altNajr: 'Home page of the Najr store', studioLatest: 'Latest from the studio: the ABAQ WordPress store and models for women’s businesses', t6: 'Women’s businesses', w7: 'ABAQ on WordPress', w7t: 'A women’s perfume store: a 3D bottle of refracting glass with a liquid that moves as the bottle moves, perfumes and prices managed from the dashboard, with a filter and a shopping bag. A concept, not a client; its images are AI-generated and no payment is taken.', altAbaq: 'Home page of the ABAQ perfume store on WordPress', w8: 'Lujain', w8t: 'A landing page for a silver-jewellery shop: a 3D ring and a live preview of a necklace with the customer’s name. A concept, not a client; its images are AI-generated.', altLujain: 'Home page of the Lujain jewellery landing page', w9: 'Bahaa', w9t: 'A landing page for a beauty salon: a tabbed price list, bridal packages and a booking that arrives on WhatsApp. A concept, not a client; its images are AI-generated.', altBahaa: 'Home page of the Bahaa salon landing page', w6: 'Mansoob on WordPress', w6t: 'A theme for an engineering office: a 3D villa rises from its drawing as you scroll, and its texts and projects are edited in the dashboard. A concept, not a client; the building images are AI-generated.', tryWp: 'Try the dashboard', code: 'Code on GitHub', altMansoobWp: 'Home page of the Mansoob WordPress theme', w4: 'Thanya', w4t: 'An immersive abaya store. A concept to show the approach, not a client.', altThanya: 'Home page of the Thanya store', altSanad: 'Sanad system page', altMizan: 'Mizan system page',
+    open: 'Open the site', openDemo: 'Open the live demo', altMansoob: 'Home page of the Mansoob site', w5: 'Najr', w5t: 'An immersive coffee store: from the ringing mortar to the roast, the dallah and the cup. A concept to show the approach, not a client.', altNajr: 'Home page of the Najr store', studioLatest: 'Latest from the studio: the ABAQ WordPress store', t6: 'Women’s businesses', w7: 'ABAQ on WordPress', w7t: 'A women’s perfume store: a 3D bottle of refracting glass with a liquid that moves as the bottle moves, perfumes and prices managed from the dashboard, with a filter and a shopping bag. A concept, not a client; its images are AI-generated and no payment is taken.', altAbaq: 'Home page of the ABAQ perfume store on WordPress', w8: 'Lujain', w8t: 'A landing page for a silver-jewellery shop: a 3D ring and a live preview of a necklace with the customer’s name. A concept, not a client; its images are AI-generated.', altLujain: 'Home page of the Lujain jewellery landing page', w9: 'Bahaa', w9t: 'A landing page for a beauty salon: a tabbed price list, bridal packages and a booking that arrives on WhatsApp. A concept, not a client; its images are AI-generated.', altBahaa: 'Home page of the Bahaa salon landing page', w6: 'Mansoob on WordPress', w6t: 'A theme for an engineering office: a 3D villa rises from its drawing as you scroll, and its texts and projects are edited in the dashboard. A concept, not a client; the building images are AI-generated.', tryWp: 'Try the dashboard', code: 'Code on GitHub', altMansoobWp: 'Home page of the Mansoob WordPress theme', w4: 'Thanya', w4t: 'An immersive abaya store. A concept to show the approach, not a client.', altThanya: 'Home page of the Thanya store', altSanad: 'Sanad system page', altMizan: 'Mizan system page',
     w10: 'Skyra flight booking', w10t: 'An immersive flight-booking portal: search and compare flights, a dynamic details page per destination with three fare tiers, and a services page comparing the packages in full. A concept, not a client; its images are AI-generated, and no payment is taken.', altSkyra: 'Home page of the Skyra flight-booking portal',
     processTitle: 'How we work', p1: 'Idea', p1t: 'You describe what you want and for whom; we write down what will be built.',
     p2: 'Design', p2t: 'You see the product and approve it before any code is written.', p3: 'Build', p3t: 'We build and test on phone and computer.',
@@ -159,6 +169,17 @@
     const link = Object.assign(document.createElement('a'), { href: url, textContent: t.again, target: channel === 'email' ? '_self' : '_blank', rel: 'noopener' });
     status.append(`${t.ready[channel]} `, link);
     link.click();
+  });
+
+  /* ---------- work filters: tabs show only the launches matching the chosen category ---------- */
+  const filterButtons = [...document.querySelectorAll('.filter')];
+  const launchItems = [...document.querySelectorAll('#launches .launch')];
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterButtons.forEach((b) => { b.classList.toggle('on', b === btn); b.setAttribute('aria-selected', b === btn ? 'true' : 'false'); });
+      const cat = btn.dataset.cat;
+      launchItems.forEach((item) => { item.classList.toggle('hide', cat !== 'all' && !item.dataset.cat.split(' ').includes(cat)); });
+    });
   });
 
   $('lang').addEventListener('click', () => setLang(lang === 'ar' ? 'en' : 'ar'));

@@ -59,6 +59,10 @@
     <p class="scroll-hint" data-i="scrollHint">مرّر للأسفل</p>
   </section>
 
+  <div class="trust">
+    <p data-i="trustLine">+12 إطلاقة · 3 أسواق (خليجي، مصر، جديد) · صيانة من 149 ر.س شهريًا</p>
+  </div>
+
   <section class="tunnel" id="tunnel" aria-labelledby="tunnel-title">
     <div class="stick">
       <div class="space" id="space" aria-hidden="true"></div>
@@ -77,22 +81,35 @@
         <div class="obj layers" aria-hidden="true"><i></i><i></i><i></i></div>
         <h3 data-i="s1">الأنظمة</h3>
         <p data-i="s1t">أنظمة تدير عملك: الطلبات، والمشتريات، والعملاء، والتقارير.</p>
+        <p class="price" data-i="s1p">من 1,990 ر.س</p>
       </li>
       <li class="card tilt">
         <div class="obj phone" aria-hidden="true"><i></i><i></i><i></i></div>
         <h3 data-i="s2">التطبيقات</h3>
         <p data-i="s2t">تطبيقات للجوال والويب يستخدمها عملاؤك أو فريقك كل يوم.</p>
+        <p class="price" data-i="s2p">من 1,990 ر.س</p>
       </li>
       <li class="card tilt">
         <div class="obj windows" aria-hidden="true"><i></i><i></i><i></i></div>
         <h3 data-i="s3">المواقع والمتاجر</h3>
         <p data-i="s3t">مواقع شركات ومتاجر إلكترونية بالعربية والإنجليزية.</p>
+        <p class="price" data-i="s3p">399 – 1,990 ر.س</p>
       </li>
       <li class="card tilt">
         <div class="obj orbit" aria-hidden="true"><i class="core"></i><i class="ring"></i><i class="ring two"></i></div>
         <h3 data-i="s4">الحلول الذكية</h3>
         <p data-i="s4t">ذكاء اصطناعي داخل عملك: يلخّص، ويصنّف، ويجيب، حسب حاجتك.</p>
+        <p class="price" data-i="s4p">تسعير حسب الحاجة</p>
       </li>
+    </ul>
+  </section>
+
+  <section class="compare" aria-labelledby="compare-title">
+    <h2 id="compare-title" data-i="compareTitle">كيف نقارن بالسوق</h2>
+    <ul class="compare-points">
+      <li><b data-i="cmp1h">بلا مقدم</b><span data-i="cmp1t">تدفع بعد اعتماد أول شاشة، لا قبلها</span></li>
+      <li><b data-i="cmp2h">تسليم أول شاشة خلال يومين</b><span data-i="cmp2t">لا أسابيع انتظار قبل أن ترى شيئًا</span></li>
+      <li><b data-i="cmp3h">سعر معلن من البداية</b><span data-i="cmp3t">399 إلى 1,990 ر.س، بلا تفاوض خلف الكواليس</span></li>
     </ul>
   </section>
 
@@ -104,7 +121,11 @@
         <ul class="tags">
           <li data-i="t1">متجر إلكتروني</li><li data-i="t2">موقع شركة</li><li data-i="t3">صفحة إطلاق</li><li data-i="t4">بوابة حجز</li><li data-i="t5">مواقع WordPress</li><li data-i="t6">أنشطة نسائية</li>
         </ul>
-        <a class="latest" href="https://seyofi.github.io/seyofi-abaq-wordpress/"data-i="studioLatest">أحدث ما في الاستوديو: متجر عَبَق على WordPress ونماذج للأنشطة النسائية</a>
+        <p class="latest-label" data-i="studioLatest">أحدث ما في الاستوديو: متجر عَبَق على WordPress</p>
+        <div class="live-preview">
+          <iframe src="https://seyofi.github.io/seyofi-abaq-wordpress/" title="معاينة حية لمتجر عَبَق" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+          <a href="https://seyofi.github.io/seyofi-abaq-wordpress/" target="_blank" rel="noopener" data-i="openLive">افتح العرض الحي ←</a>
+        </div>
       </div>
       <div class="deck" id="deck" aria-hidden="true">
         <figure data-slot="-2"><img src="img/thanya.webp" alt="" loading="lazy" width="960" height="600"></figure>
@@ -118,8 +139,15 @@
 
   <section class="work" id="work" aria-labelledby="work-title">
     <h2 id="work-title" data-i="workTitle">ما أطلقناه</h2>
-    <ul class="launches">
-      <li class="launch wide tilt">
+    <div class="filters" role="tablist" aria-label="تصفية الأعمال">
+      <button type="button" class="filter on" data-cat="all" data-i="filAll" role="tab" aria-selected="true">الكل</button>
+      <button type="button" class="filter" data-cat="women" data-i="filWomen" role="tab" aria-selected="false">نسائي</button>
+      <button type="button" class="filter" data-cat="company" data-i="filCompany" role="tab" aria-selected="false">مواقع شركات</button>
+      <button type="button" class="filter" data-cat="store" data-i="filStore" role="tab" aria-selected="false">متاجر</button>
+      <button type="button" class="filter" data-cat="system" data-i="filSystem" role="tab" aria-selected="false">أنظمة</button>
+    </div>
+    <ul class="launches" id="launches">
+      <li class="launch wide tilt" data-cat="store">
         <img src="img/skyra.webp" alt="الصفحة الرئيسية لبوابة حجز طيران Skyra" data-alt="altSkyra" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w10">Skyra لحجز الطيران</h3>
@@ -127,7 +155,7 @@
           <a href="https://seyofi.github.io/seyofi-skyra-flights/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch wide tilt">
+      <li class="launch wide tilt" data-cat="women store">
         <img src="img/abaq-wp.webp" alt="الصفحة الرئيسية لمتجر عَبَق للعطور على WordPress" data-alt="altAbaq" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w7">عَبَق على WordPress</h3>
@@ -139,7 +167,7 @@
           </p>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="women">
         <img src="img/lujain.webp" alt="الصفحة الرئيسية لصفحة هبوط لُجَين للمجوهرات" data-alt="altLujain" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w8">لُجَين</h3>
@@ -147,7 +175,7 @@
           <a href="https://seyofi.github.io/seyofi-womens-launch-kit/silver/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="women">
         <img src="img/bahaa.webp" alt="الصفحة الرئيسية لصفحة هبوط بَهاء لصالون التجميل" data-alt="altBahaa" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w9">بَهاء</h3>
@@ -155,7 +183,7 @@
           <a href="https://seyofi.github.io/seyofi-womens-launch-kit/salon/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch wide tilt">
+      <li class="launch wide tilt" data-cat="company">
         <img src="img/mansoob-wp.webp" alt="الصفحة الرئيسية لقالب منسوب على WordPress" data-alt="altMansoobWp" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w6">منسوب على WordPress</h3>
@@ -167,7 +195,7 @@
           </p>
         </div>
       </li>
-      <li class="launch wide tilt">
+      <li class="launch wide tilt" data-cat="store">
         <img src="img/najr.webp" alt="الصفحة الرئيسية لمتجر نَجْر" data-alt="altNajr" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w5">نَجْر</h3>
@@ -175,7 +203,7 @@
           <a href="https://seyofi.github.io/seyofi-coffee-store/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="company">
         <img src="img/mansoob-home.webp" alt="الصفحة الرئيسية لموقع منسوب" data-alt="altMansoob" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w1">منسوب</h3>
@@ -183,7 +211,7 @@
           <a href="https://seyofi.github.io/seyofi-engineering-consultancy/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="women store">
         <img src="img/thanya.webp" alt="الصفحة الرئيسية لمتجر ثنية" data-alt="altThanya" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w4">ثَنْية</h3>
@@ -191,7 +219,7 @@
           <a href="https://seyofi.github.io/seyofi-abaya-store/" target="_blank" rel="noopener" data-i="open">افتح الموقع</a>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="system">
         <img src="img/sanad.webp" alt="صفحة نظام سند" data-alt="altSanad" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w2">سند</h3>
@@ -199,7 +227,7 @@
           <a href="https://seyofi.github.io/sanad/" target="_blank" rel="noopener" data-i="openDemo">افتح العرض الحي</a>
         </div>
       </li>
-      <li class="launch tilt">
+      <li class="launch tilt" data-cat="system">
         <img src="img/mizan.webp" alt="صفحة نظام ميزان" data-alt="altMizan" loading="lazy" width="960" height="600">
         <div>
           <h3 data-i="w3">ميزان</h3>
@@ -219,6 +247,16 @@
       <li><span aria-hidden="true">3</span><h3 data-i="p3">البناء</h3><p data-i="p3t">نبني ونختبر على الجوال والحاسوب.</p></li>
       <li><span aria-hidden="true">4</span><h3 data-i="p4">الإطلاق</h3><p data-i="p4t">ننشره، ونسلّمك طريقة تشغيله وتعديله.</p></li>
     </ol>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title" data-i="faqTitle">أسئلة شائعة</h2>
+    <div class="faq-list">
+      <details><summary data-i="faq1q">هل أدفع مقدمًا؟</summary><p data-i="faq1a">لا، بلا مقدم أبدًا. نجهّز أول شاشة باسمك خلال يومين دون التزام، وتدفع بعد اعتمادها وقبل التسليم.</p></details>
+      <details><summary data-i="faq2q">كم يستغرق التسليم؟</summary><p data-i="faq2a">أول شاشة خلال يومين تقريبًا. المشروع كاملًا من أسبوع إلى أسبوعين حسب حجمه.</p></details>
+      <details><summary data-i="faq3q">هل الصور حقيقية أم بالذكاء الاصطناعي؟</summary><p data-i="faq3a">كل نموذج تصوري معلَّم بوضوح إن كانت صوره مولّدة بالذكاء الاصطناعي. لمشروعك الفعلي نستخدم صورك الحقيقية أو نولّد صورًا ونخبرك بذلك.</p></details>
+      <details><summary data-i="faq4q">ماذا لو لم يعجبني التصميم؟</summary><p data-i="faq4a">تعتمد أول شاشة قبل أي دفع. إن لم تعجبك، نعدّلها أو نوقف العمل دون أي التزام مالي عليك.</p></details>
+    </div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="contact-title">

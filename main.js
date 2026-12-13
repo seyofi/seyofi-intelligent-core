@@ -18,7 +18,6 @@
     w2: 'Sanad', w2t: 'Purchasing forms in a single file that works offline.', w3: 'Mizan', w3t: 'Compare supplier quotations and pick the one that weighs most.',
     open: 'Open the site', openDemo: 'Open the live demo', altMansoob: 'Home page of the Mansoob site', w5: 'Najr', w5t: 'An immersive coffee store: from the ringing mortar to the roast, the dallah and the cup. A concept to show the approach, not a client.', altNajr: 'Home page of the Najr store', studioLatest: 'Latest from the studio: the ABAQ WordPress store and models for women’s businesses', t6: 'Women’s businesses', w7: 'ABAQ on WordPress', w7t: 'A women’s perfume store: a 3D bottle of refracting glass with a liquid that moves as the bottle moves, perfumes and prices managed from the dashboard, with a filter and a shopping bag. A concept, not a client; its images are AI-generated and no payment is taken.', altAbaq: 'Home page of the ABAQ perfume store on WordPress', w8: 'Lujain', w8t: 'A landing page for a silver-jewellery shop: a 3D ring and a live preview of a necklace with the customer’s name. A concept, not a client; its images are AI-generated.', altLujain: 'Home page of the Lujain jewellery landing page', w9: 'Bahaa', w9t: 'A landing page for a beauty salon: a tabbed price list, bridal packages and a booking that arrives on WhatsApp. A concept, not a client; its images are AI-generated.', altBahaa: 'Home page of the Bahaa salon landing page', w6: 'Mansoob on WordPress', w6t: 'A theme for an engineering office: a 3D villa rises from its drawing as you scroll, and its texts and projects are edited in the dashboard. A concept, not a client; the building images are AI-generated.', tryWp: 'Try the dashboard', code: 'Code on GitHub', altMansoobWp: 'Home page of the Mansoob WordPress theme', w4: 'Thanya', w4t: 'An immersive abaya store. A concept to show the approach, not a client.', altThanya: 'Home page of the Thanya store', altSanad: 'Sanad system page', altMizan: 'Mizan system page',
     w10: 'Skyra flight booking', w10t: 'An immersive flight-booking portal: search and compare flights, a dynamic details page per destination with three fare tiers, and a services page comparing the packages in full. A concept, not a client; its images are AI-generated, and no payment is taken.', altSkyra: 'Home page of the Skyra flight-booking portal',
-    chipText: '12+ launches, across 3 markets',
     processTitle: 'How we work', p1: 'Idea', p1t: 'You describe what you want and for whom; we write down what will be built.',
     p2: 'Design', p2t: 'You see the product and approve it before any code is written.', p3: 'Build', p3t: 'We build and test on phone and computer.',
     p4: 'Launch', p4t: 'We publish it and hand you how to run and change it.',
@@ -161,15 +160,6 @@
     status.append(`${t.ready[channel]} `, link);
     link.click();
   });
-
-  /* glass chip: a gentle tilt towards the pointer, a reminder this is a live surface */
-  const chip = $('glassChip');
-  if (chip && !matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(pointer: fine)').matches) {
-    addEventListener('pointermove', (e) => {
-      const nx = (e.clientX / innerWidth) * 2 - 1, ny = (e.clientY / innerHeight) * 2 - 1;
-      chip.style.transform = `perspective(600px) rotateX(${ny * -4}deg) rotateY(${nx * 6}deg)`;
-    }, { passive: true });
-  }
 
   $('lang').addEventListener('click', () => setLang(lang === 'ar' ? 'en' : 'ar'));
   let saved = new URLSearchParams(location.search).get('lang');

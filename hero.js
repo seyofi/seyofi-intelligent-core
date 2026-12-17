@@ -3,6 +3,10 @@
 (() => {
   const canvas = document.getElementById('gl');
   const hero = document.getElementById('hero');
+  if (!(canvas instanceof HTMLCanvasElement) || !(hero instanceof Element)) {
+    document.documentElement.classList.add('no-gl');
+    return;
+  }
   const gl = canvas.getContext('webgl', { alpha: true, antialias: false, powerPreference: 'low-power' });
   if (!gl) { document.documentElement.classList.add('no-gl'); return; }
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
